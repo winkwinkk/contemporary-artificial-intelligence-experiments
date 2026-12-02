@@ -1,0 +1,72 @@
+{
+  "evaluation_split": "validation",
+  "test_evaluated": false,
+  "run_kind": "full",
+  "checkpoint_epoch": 27,
+  "samples": 5000,
+  "accuracy": 0.8386,
+  "loss": 0.4756839904308319,
+  "macro_f1": 0.8391239210298324,
+  "per_class": [
+    {
+      "class": "airplane",
+      "correct": 445,
+      "total": 500,
+      "accuracy": 0.89
+    },
+    {
+      "class": "automobile",
+      "correct": 440,
+      "total": 500,
+      "accuracy": 0.88
+    },
+    {
+      "class": "bird",
+      "correct": 434,
+      "total": 500,
+      "accuracy": 0.868
+    },
+    {
+      "class": "cat",
+      "correct": 321,
+      "total": 500,
+      "accuracy": 0.642
+    },
+    {
+      "class": "deer",
+      "correct": 414,
+      "total": 500,
+      "accuracy": 0.828
+    },
+    {
+      "class": "dog",
+      "correct": 392,
+      "total": 500,
+      "accuracy": 0.784
+    },
+    {
+      "class": "frog",
+      "correct": 450,
+      "total": 500,
+      "accuracy": 0.9
+    },
+    {
+      "class": "horse",
+      "correct": 448,
+      "total": 500,
+      "accuracy": 0.896
+    },
+    {
+      "class": "ship",
+      "correct": 439,
+      "total": 500,
+      "accuracy": 0.878
+    },
+    {
+      "class": "truck",
+      "correct": 410,
+      "total": 500,
+      "accuracy": 0.82
+    }
+  ]
+}

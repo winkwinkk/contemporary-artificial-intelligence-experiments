@@ -1,0 +1,121 @@
+{
+  "device": "cpu",
+  "threads": 8,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.6.0+cpu",
+  "input_source": "first 128 saved validation indices, ToTensor + training normalization",
+  "input_sha256": "24660ad174aebef09f415ec86bd414f087f37b52726fcdbc2804962e41b79560",
+  "timing_scope": "model forward only, batch 128; excludes data loading and preprocessing",
+  "note": "Amortized per-image time is not batch-size-1 latency; sequential host timings may vary.",
+  "test_evaluated": false,
+  "records": [
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e1\\A2_screening",
+      "checkpoint_epoch": 8,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 133.47739999881014,
+      "p95_batch_ms": 137.41665999696124,
+      "median_amortized_ms_per_image": 1.0427921874907042,
+      "images_per_second": 958.9638395798917,
+      "parameters": 1148874
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S0_screening",
+      "checkpoint_epoch": 8,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 152.27040000172565,
+      "p95_batch_ms": 161.27305999980308,
+      "median_amortized_ms_per_image": 1.1896125000134816,
+      "images_per_second": 840.6098624456848,
+      "parameters": 1190922
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S1_screening",
+      "checkpoint_epoch": 10,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 156.23480000067502,
+      "p95_batch_ms": 162.7379000041401,
+      "median_amortized_ms_per_image": 1.2205843750052736,
+      "images_per_second": 819.2796995256305,
+      "parameters": 1191502
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S2_screening",
+      "checkpoint_epoch": 10,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 153.46889999636915,
+      "p95_batch_ms": 166.54186000378104,
+      "median_amortized_ms_per_image": 1.198975781221634,
+      "images_per_second": 834.0452039665906,
+      "parameters": 1193106
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S3_screening",
+      "checkpoint_epoch": 7,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 153.31829999922775,
+      "p95_batch_ms": 160.22953999927267,
+      "median_amortized_ms_per_image": 1.1977992187439668,
+      "images_per_second": 834.8644617155599,
+      "parameters": 1199386
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_screening",
+      "checkpoint_epoch": 10,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 158.80660000402713,
+      "p95_batch_ms": 168.44567999942228,
+      "median_amortized_ms_per_image": 1.240676562531462,
+      "images_per_second": 806.0118407972595,
+      "parameters": 1202150
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e1\\A2_full",
+      "checkpoint_epoch": 27,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 130.69619999441784,
+      "p95_batch_ms": 138.36290000035657,
+      "median_amortized_ms_per_image": 1.0210640624563894,
+      "images_per_second": 979.3704790611127,
+      "parameters": 1148874
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S0_full",
+      "checkpoint_epoch": 33,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 150.9105000004638,
+      "p95_batch_ms": 157.34919999813428,
+      "median_amortized_ms_per_image": 1.1789882812536234,
+      "images_per_second": 848.1848512834204,
+      "parameters": 1190922
+    },
+    {
+      "run_path": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_full",
+      "checkpoint_epoch": 34,
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 160.04039999825181,
+      "p95_batch_ms": 164.87684000312584,
+      "median_amortized_ms_per_image": 1.2503156249863423,
+      "images_per_second": 799.798051000861,
+      "parameters": 1202150
+    }
+  ]
+}

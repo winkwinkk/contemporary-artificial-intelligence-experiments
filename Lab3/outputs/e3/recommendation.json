@@ -1,0 +1,21 @@
+{
+  "preferred_validated_schedule": "cosine",
+  "preferred_50_epoch_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\T1_cosine",
+  "best_val_accuracy": 0.919,
+  "weight_decay_currently_retained": 0.0005,
+  "wd_screening_winner": 0.0,
+  "wd_screening_delta_pp": 2.539999999999998,
+  "wd_followup_candidate_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\R0_screening",
+  "wd_followup_requirement": "If further budget is allocated, continue the screening winner to 50 epochs with fixed LR and compare against T0 before combining with cosine.",
+  "retained_configuration_basis": "Only the matched 50-epoch scheduler comparison validates this retained configuration; WD alternatives remain screening results.",
+  "wd_50_epoch_improvement_not_established": true,
+  "extensions_not_run": [
+    "StepLR",
+    "WD full continuation",
+    "combined strategy",
+    "actual early stopping",
+    "multiple seeds"
+  ],
+  "single_seed_only": true,
+  "test_evaluated": false
+}

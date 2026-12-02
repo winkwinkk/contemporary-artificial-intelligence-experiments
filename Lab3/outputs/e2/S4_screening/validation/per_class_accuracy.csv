@@ -1,0 +1,11 @@
+class,correct,total,accuracy
+airplane,464,500,0.928
+automobile,473,500,0.946
+bird,389,500,0.778
+cat,409,500,0.818
+deer,377,500,0.754
+dog,351,500,0.702
+frog,459,500,0.918
+horse,401,500,0.802
+ship,443,500,0.886
+truck,400,500,0.8

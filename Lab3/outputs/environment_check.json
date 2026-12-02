@@ -1,0 +1,29 @@
+{
+  "python": "3.10.21 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:35:39) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "torchvision": "0.21.0+cpu",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "seaborn": "0.13.2",
+    "tqdm": "4.67.1",
+    "PyYAML": "6.0.2",
+    "tensorboard": "2.19.0",
+    "ipykernel": "6.29.5"
+  },
+  "cuda_available": false,
+  "torch_cuda": null,
+  "batch_shape": [
+    32,
+    3,
+    32,
+    32
+  ],
+  "smoke_loss": 2.3191661834716797,
+  "forward_backward_optimizer": "passed",
+  "note": "This is an environment check, not an experiment training result."
+}

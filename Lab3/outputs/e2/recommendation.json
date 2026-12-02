@@ -1,0 +1,10 @@
+{
+  "recommended_model": "S4 Residual+SE",
+  "recommended_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_full",
+  "chosen_se_candidate": "S4",
+  "se_delta_vs_S0_pp": 0.7199999999999984,
+  "residual_delta_vs_CNN_pp": 1.5199999999999991,
+  "single_seed_only": true,
+  "test_evaluated": false,
+  "rule": "max best validation accuracy at matched 50 epochs; tie favors fewer parameters"
+}

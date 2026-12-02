@@ -1,0 +1,24 @@
+{
+  "new_epoch_count": 130,
+  "new_elapsed_epoch_seconds": 26745.146165400005,
+  "new_elapsed_epoch_hours": 7.429207268166668,
+  "runs": {
+    "S0": {
+      "best_epoch": 33,
+      "median_epoch_seconds": 184.99698654999884,
+      "max_epoch_seconds": 188.71084709999923,
+      "max_time_epoch": 39,
+      "elapsed_epoch_seconds": 9257.85509619999
+    },
+    "S4": {
+      "best_epoch": 34,
+      "median_epoch_seconds": 200.29388644999744,
+      "max_epoch_seconds": 1236.4479747000005,
+      "max_time_epoch": 49,
+      "elapsed_epoch_seconds": 11789.750801700011
+    }
+  },
+  "continuation_prefix_matches": true,
+  "test_evaluated": false,
+  "note": "S4 epoch 49 has anomalously long elapsed time; total elapsed is not pure compute cost."
+}

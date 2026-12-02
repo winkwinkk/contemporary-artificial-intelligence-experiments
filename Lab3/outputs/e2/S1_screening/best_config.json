@@ -1,0 +1,38 @@
+{
+  "experiment": "E2",
+  "seed": 2026,
+  "data_dir": "data",
+  "split_file": "data/splits/cifar10_seed2026.npz",
+  "dataset_info": "data/dataset_info.json",
+  "channels": [
+    64,
+    128,
+    256
+  ],
+  "dropout": 0.0,
+  "batch_size": 128,
+  "epochs": 10,
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "num_workers": 0,
+  "num_threads": 8,
+  "device": "cpu",
+  "log_every": 50,
+  "augmentation": "flip",
+  "scheduler": "none",
+  "loss": "cross_entropy",
+  "model": "residual",
+  "se_stages": [
+    1
+  ],
+  "se_reduction": 16,
+  "planned_epochs": 50,
+  "train_limit": 0,
+  "val_limit": 0,
+  "best_epoch": 10,
+  "best_val_accuracy": 0.831,
+  "parameters": 1191502,
+  "run_kind": "screening",
+  "selection": "max validation accuracy; tie: min validation loss"
+}

@@ -1,0 +1,12 @@
+E3 scheduler_comparison: matched 50-epoch budgets; all validation metrics.
+Controlled configurations, saved split, predictions, confusion matrices and LR trajectories audited.
+
+T0 Fixed (reused): best val=86.10%, Macro-F1=0.859584, epoch=34, delta=+0.00pp, last-10 mean=81.65%, last-10 range=6.62pp, logged elapsed=11789.8s, time-outlier epochs=[49]
+T1 Cosine: best val=91.90%, Macro-F1=0.918767, epoch=44, delta=+5.80pp, last-10 mean=91.77%, last-10 range=0.26pp, logged elapsed=13566.4s, time-outlier epochs=[32]
+
+Last-10 statistics describe within-run epoch behavior, not across-seed uncertainty.
+Single seed: no significance or cross-seed standard deviation is claimed.
+Logged elapsed time retains waits/outliers; it does not isolate pure model computation.
+Weight-decay short-budget rankings are not 50-epoch results or definitive optimum coefficients.
+Augmented online train accuracy and clean validation accuracy measure different input conditions.
+No test evaluation. Conditional extensions have not been run.

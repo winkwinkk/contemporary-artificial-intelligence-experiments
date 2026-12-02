@@ -1,0 +1,47 @@
+{
+  "core_new_epochs": 80,
+  "scheduler_state_verified": true,
+  "new_logged_epoch_seconds": 19523.860145199928,
+  "new_runs_elapsed": [
+    {
+      "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\T1_cosine",
+      "epochs": 50,
+      "logged_seconds": 13566.39598939997,
+      "median_epoch_seconds": 202.60317195000243,
+      "anomalous_elapsed_epochs": [
+        32
+      ]
+    },
+    {
+      "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\R0_screening",
+      "epochs": 10,
+      "logged_seconds": 1944.1079910999833,
+      "median_epoch_seconds": 193.6987148499975,
+      "anomalous_elapsed_epochs": []
+    },
+    {
+      "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\R1_screening",
+      "epochs": 10,
+      "logged_seconds": 1991.426819300017,
+      "median_epoch_seconds": 199.89030625000305,
+      "anomalous_elapsed_epochs": []
+    },
+    {
+      "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\R3_screening",
+      "epochs": 10,
+      "logged_seconds": 2021.9293453999562,
+      "median_epoch_seconds": 202.29036839999026,
+      "anomalous_elapsed_epochs": []
+    }
+  ],
+  "elapsed_time_note": "Raw logged train/validation times include waits; not isolated computation or total wall-clock task duration.",
+  "registry_entries_verified": 4,
+  "registry_test_scores_empty": true,
+  "reference_50_epochs_reused": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_full",
+  "reference_10_epochs_reused": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_screening",
+  "early_stop_record_type": "log_replay_simulation",
+  "test_evaluated": false,
+  "best_cosine_accuracy": 0.919,
+  "simulations": 2,
+  "controlled_comparisons": "passed"
+}

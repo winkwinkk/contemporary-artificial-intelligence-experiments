@@ -1,0 +1,60 @@
+[
+  {
+    "scheme": "T0 Fixed",
+    "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e2\\S4_full",
+    "record_type": "log_replay_simulation",
+    "monitor": "val_loss",
+    "patience": 8,
+    "min_delta": 0,
+    "triggered": true,
+    "simulated_stop_epoch": 26,
+    "monitored_best_loss": 0.46648874020576475,
+    "monitored_best_loss_epoch": 18,
+    "prefix_best_accuracy_epoch": 18,
+    "prefix_best_val_accuracy": 0.8442,
+    "full_best_accuracy_epoch": 34,
+    "full_best_val_accuracy": 0.861,
+    "accuracy_loss_vs_full_pp": 1.6800000000000037,
+    "completed_epochs": 50,
+    "simulated_saved_epochs": 24,
+    "simulated_saved_epoch_fraction": 0.48,
+    "estimated_prefix_elapsed_seconds": 5175.924717300015,
+    "estimated_avoided_elapsed_seconds": 6613.826084399996,
+    "anomalous_elapsed_epochs": [
+      49
+    ],
+    "actual_training_saved": false,
+    "checkpoint_exported": false,
+    "test_evaluated": false,
+    "note": "Retrospective simulation only; elapsed estimates include logged waits/outliers. No prefix checkpoint is reconstructed from metrics."
+  },
+  {
+    "scheme": "T1 Cosine",
+    "source_run": "C:\\\u5f53\u4ee3\u4eba\u5de5\u667a\u80fd\\lab3\\outputs\\e3\\T1_cosine",
+    "record_type": "log_replay_simulation",
+    "monitor": "val_loss",
+    "patience": 8,
+    "min_delta": 0,
+    "triggered": false,
+    "simulated_stop_epoch": 50,
+    "monitored_best_loss": 0.2725893695116043,
+    "monitored_best_loss_epoch": 50,
+    "prefix_best_accuracy_epoch": 44,
+    "prefix_best_val_accuracy": 0.919,
+    "full_best_accuracy_epoch": 44,
+    "full_best_val_accuracy": 0.919,
+    "accuracy_loss_vs_full_pp": 0.0,
+    "completed_epochs": 50,
+    "simulated_saved_epochs": 0,
+    "simulated_saved_epoch_fraction": 0.0,
+    "estimated_prefix_elapsed_seconds": 13566.39598939997,
+    "estimated_avoided_elapsed_seconds": 0,
+    "anomalous_elapsed_epochs": [
+      32
+    ],
+    "actual_training_saved": false,
+    "checkpoint_exported": false,
+    "test_evaluated": false,
+    "note": "Retrospective simulation only; elapsed estimates include logged waits/outliers. No prefix checkpoint is reconstructed from metrics."
+  }
+]

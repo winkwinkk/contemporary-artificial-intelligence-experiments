@@ -1,0 +1,34 @@
+E0 validation analysis
+Run type: full; completed epochs: 50
+Parameters: 1,148,874
+Best epoch: 27; validation accuracy: 82.3600%
+Validation Macro-F1: 0.827226; loss: 0.546620
+Last epoch: train accuracy 93.6422%, validation accuracy 66.7800%
+Total epoch compute: 8780.9s (2.44h); excludes startup and plotting.
+Test set evaluated: no
+
+Validation per-class accuracy:
+airplane: 404/500 = 80.80%
+automobile: 450/500 = 90.00%
+bird: 439/500 = 87.80%
+cat: 367/500 = 73.40%
+deer: 426/500 = 85.20%
+dog: 385/500 = 77.00%
+frog: 419/500 = 83.80%
+horse: 379/500 = 75.80%
+ship: 448/500 = 89.60%
+truck: 401/500 = 80.20%
+
+Largest directed validation confusions:
+dog -> cat: 56/500 (11.20% of true class)
+cat -> dog: 52/500 (10.40% of true class)
+frog -> bird: 47/500 (9.40% of true class)
+airplane -> bird: 41/500 (8.20% of true class)
+deer -> bird: 35/500 (7.00% of true class)
+
+Interpretation limits:
+Training accuracy is an online training-mode metric; validation uses the epoch-end eval model.
+A late training/validation gap may suggest overfitting, but batch normalization and model timing also differ.
+Confusion counts alone do not establish visual causes. Inspect misclassified_samples.png before proposing hypotheses.
+One seed does not quantify run-to-run uncertainty. The best epoch is selected on validation, not test.
+Artifact audit: passed.

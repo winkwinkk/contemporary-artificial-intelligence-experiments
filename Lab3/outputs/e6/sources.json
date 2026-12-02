@@ -1,0 +1,191 @@
+[
+  {
+    "candidate": "C0",
+    "source_run": "outputs/e0_screening",
+    "config": {
+      "experiment": "E0",
+      "seed": 2026,
+      "data_dir": "data",
+      "split_file": "data/splits/cifar10_seed2026.npz",
+      "dataset_info": "data/dataset_info.json",
+      "channels": [
+        64,
+        128,
+        256
+      ],
+      "dropout": 0.0,
+      "batch_size": 128,
+      "epochs": 50,
+      "learning_rate": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "num_workers": 0,
+      "num_threads": 8,
+      "device": "cpu",
+      "log_every": 50,
+      "augmentation": "none",
+      "scheduler": "none",
+      "loss": "cross_entropy",
+      "planned_epochs": 50,
+      "train_limit": 0,
+      "val_limit": 0
+    },
+    "best_checkpoint": "outputs/e0_screening/best_model.pth",
+    "evaluation_split": "validation"
+  },
+  {
+    "candidate": "C1",
+    "source_run": "outputs/e1/A2_full",
+    "config": {
+      "experiment": "E1",
+      "seed": 2026,
+      "data_dir": "data",
+      "split_file": "data/splits/cifar10_seed2026.npz",
+      "dataset_info": "data/dataset_info.json",
+      "channels": [
+        64,
+        128,
+        256
+      ],
+      "dropout": 0.0,
+      "batch_size": 128,
+      "epochs": 50,
+      "learning_rate": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "num_workers": 0,
+      "num_threads": 8,
+      "device": "cpu",
+      "log_every": 50,
+      "augmentation": "flip",
+      "scheduler": "none",
+      "loss": "cross_entropy",
+      "planned_epochs": 50,
+      "train_limit": 0,
+      "val_limit": 0
+    },
+    "best_checkpoint": "outputs/e1/A2_full/best_model.pth",
+    "evaluation_split": "validation"
+  },
+  {
+    "candidate": "C2",
+    "source_run": "outputs/e2/S0_full",
+    "config": {
+      "experiment": "E2",
+      "seed": 2026,
+      "data_dir": "data",
+      "split_file": "data/splits/cifar10_seed2026.npz",
+      "dataset_info": "data/dataset_info.json",
+      "channels": [
+        64,
+        128,
+        256
+      ],
+      "dropout": 0.0,
+      "batch_size": 128,
+      "epochs": 50,
+      "learning_rate": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "num_workers": 0,
+      "num_threads": 8,
+      "device": "cpu",
+      "log_every": 50,
+      "augmentation": "flip",
+      "scheduler": "none",
+      "loss": "cross_entropy",
+      "model": "residual",
+      "se_stages": [],
+      "se_reduction": 16,
+      "planned_epochs": 50,
+      "train_limit": 0,
+      "val_limit": 0
+    },
+    "best_checkpoint": "outputs/e2/S0_full/best_model.pth",
+    "evaluation_split": "validation"
+  },
+  {
+    "candidate": "C3",
+    "source_run": "outputs/e2/S4_full",
+    "config": {
+      "experiment": "E2",
+      "seed": 2026,
+      "data_dir": "data",
+      "split_file": "data/splits/cifar10_seed2026.npz",
+      "dataset_info": "data/dataset_info.json",
+      "channels": [
+        64,
+        128,
+        256
+      ],
+      "dropout": 0.0,
+      "batch_size": 128,
+      "epochs": 50,
+      "learning_rate": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "num_workers": 0,
+      "num_threads": 8,
+      "device": "cpu",
+      "log_every": 50,
+      "augmentation": "flip",
+      "scheduler": "none",
+      "loss": "cross_entropy",
+      "model": "residual",
+      "se_stages": [
+        1,
+        2,
+        3
+      ],
+      "se_reduction": 16,
+      "planned_epochs": 50,
+      "train_limit": 0,
+      "val_limit": 0
+    },
+    "best_checkpoint": "outputs/e2/S4_full/best_model.pth",
+    "evaluation_split": "validation"
+  },
+  {
+    "candidate": "C4",
+    "source_run": "outputs/e3/T1_cosine",
+    "config": {
+      "experiment": "E3",
+      "seed": 2026,
+      "data_dir": "data",
+      "split_file": "data/splits/cifar10_seed2026.npz",
+      "dataset_info": "data/dataset_info.json",
+      "channels": [
+        64,
+        128,
+        256
+      ],
+      "dropout": 0.0,
+      "batch_size": 128,
+      "epochs": 50,
+      "learning_rate": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "num_workers": 0,
+      "num_threads": 8,
+      "device": "cpu",
+      "log_every": 50,
+      "augmentation": "flip",
+      "scheduler": "cosine",
+      "loss": "cross_entropy",
+      "model": "residual",
+      "se_stages": [
+        1,
+        2,
+        3
+      ],
+      "se_reduction": 16,
+      "cosine_t_max": 50,
+      "cosine_eta_min": 0.001,
+      "planned_epochs": 50,
+      "train_limit": 0,
+      "val_limit": 0
+    },
+    "best_checkpoint": "outputs/e3/T1_cosine/best_model.pth",
+    "evaluation_split": "validation"
+  }
+]

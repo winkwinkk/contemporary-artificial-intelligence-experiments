@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "corrected": 1201,
+    "both_wrong": 619,
+    "regressed": 320,
+    "both_correct": 7860
+  },
+  "net_extra_correct": 881,
+  "sample_selection_rule": "first ascending official test indices in each outcome group",
+  "illustrative_samples_not_random_representatives": true,
+  "error_cases": [
+    {
+      "test_index": 6,
+      "group": "corrected"
+    },
+    {
+      "test_index": 15,
+      "group": "corrected"
+    },
+    {
+      "test_index": 35,
+      "group": "both_wrong"
+    },
+    {
+      "test_index": 59,
+      "group": "both_wrong"
+    },
+    {
+      "test_index": 53,
+      "group": "regressed"
+    },
+    {
+      "test_index": 58,
+      "group": "regressed"
+    },
+    {
+      "test_index": 0,
+      "group": "both_correct"
+    },
+    {
+      "test_index": 1,
+      "group": "both_correct"
+    },
+    {
+      "test_index": 61,
+      "group": "both_wrong"
+    },
+    {
+      "test_index": 68,
+      "group": "regressed"
+    }
+  ],
+  "gradcam_cases": [
+    {
+      "test_index": 6,
+      "group": "corrected"
+    },
+    {
+      "test_index": 35,
+      "group": "both_wrong"
+    },
+    {
+      "test_index": 53,
+      "group": "regressed"
+    },
+    {
+      "test_index": 0,
+      "group": "both_correct"
+    },
+    {
+      "test_index": 15,
+      "group": "corrected"
+    }
+  ]
+}

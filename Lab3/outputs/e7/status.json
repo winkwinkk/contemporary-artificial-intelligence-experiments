@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "scope": "E7 final test and explanations",
+  "test_evaluated": true,
+  "frozen_manifest_sha256": "656a1c3dc0000fab8b40b36821a93118f9ca6d8073b8e34b920a31a44a299391",
+  "new_training_epochs": 0,
+  "next_task": "formal report and submission packaging"
+}

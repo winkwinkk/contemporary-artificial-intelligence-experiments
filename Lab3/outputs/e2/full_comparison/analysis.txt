@@ -1,0 +1,26 @@
+E2 full_comparison: 50 epochs, seed 2026, horizontal flip.
+Configuration, split and validation prediction audits passed. No test evaluation.
+
+M0 CNN: val=83.86%, Macro-F1=0.839124, best epoch=27, parameters=1148874, delta vs S0=-1.52pp, time=8446.4s
+S0 Residual: val=85.38%, Macro-F1=0.853559, best epoch=33, parameters=1190922, delta vs S0=+0.00pp, time=9257.9s
+S4 Residual+SE: val=86.10%, Macro-F1=0.859584, best epoch=34, parameters=1202150, delta vs S0=+0.72pp, time=11789.8s
+
+Residual vs ordinary CNN: +1.52 percentage points.
+Residual model adds projected shortcuts and changes the second activation to after addition; parameter counts differ.
+SE variants share main/shortcut initial weights, data split and budgets; only SE placement differs.
+Short-budget position rankings may change with more training. Only S0 and the selected SE candidate receive full training.
+Single seed: no across-seed standard deviation or significance claim.
+Inference timings use fixed validation inputs, 8 CPU threads, batch 128, 5 warmups and 25 measured batches.
+Times exclude preprocessing; amortized per-image cost is not batch-size-1 latency. Host load may vary.
+Best checkpoints are selected on validation; final independent testing remains for E6/E7.
+
+SE class-level effects relative to S0 (percentage points):
+S4 Residual+SE: largest increase dog +17.6; largest decrease cat -15.2
+Extra parameters vs S0: 11228 (0.94%).
+Measured model-forward batch latency change vs S0: +6.05%.
+
+Elapsed training-time diagnostics:
+M0 CNN: median epoch 169.8s, max epoch 176.1s at epoch 17.
+S0 Residual: median epoch 185.0s, max epoch 188.7s at epoch 39.
+S4 Residual+SE: median epoch 200.3s, max epoch 1236.4s at epoch 49.
+Anomalously long elapsed epoch: totals retain it; do not attribute the entire time difference to model architecture.

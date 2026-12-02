@@ -1,0 +1,29 @@
+E1 screening: equal 10-epoch budgets, one fixed seed 2026.
+All metrics are validation metrics. Test set not evaluated.
+All controlled configuration fields and split metadata match. Artifact audit passed.
+
+A0 Normalize: best val=80.98%, delta=+0.00 percentage points, best epoch=10, time=1654.5s
+A1 Crop: best val=79.62%, delta=-1.36 percentage points, best epoch=10, time=1587.6s
+A2 Flip: best val=80.08%, delta=-0.90 percentage points, best epoch=8, time=1600.3s
+A3 Crop+Flip: best val=79.16%, delta=-1.82 percentage points, best epoch=8, time=1681.1s
+A4 Crop+Flip+Cutout: best val=77.86%, delta=-3.12 percentage points, best epoch=10, time=1669.0s
+
+Screening ablations (percentage points):
+Crop vs none: -1.36
+Flip vs none: -0.90
+Crop+Flip vs Crop: -0.46
+Crop+Flip vs Flip: -0.92
+Adding Cutout to Crop+Flip: -1.30
+These short-budget rankings can differ after full training.
+
+Largest class-level increases/decreases vs A0 (percentage points):
+A1 Crop: largest increase bird +19.0; largest decrease cat -14.8
+A2 Flip: largest increase dog +24.0; largest decrease deer -33.8
+A3 Crop+Flip: largest increase dog +25.2; largest decrease deer -19.4
+A4 Crop+Flip+Cutout: largest increase dog +10.2; largest decrease frog -20.8
+
+Training metrics for augmented runs are measured on randomly transformed images.
+Lower online training accuracy can reflect a harder task and is not directly comparable to clean validation accuracy.
+No repeated seeds: no standard deviation or statistical significance is claimed.
+Elapsed times are measured sequentially on the same host but host load and clock speed can vary.
+The fully trained candidate was selected using validation; an independent test comparison remains for E6/E7.

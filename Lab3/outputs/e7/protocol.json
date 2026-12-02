@@ -1,0 +1,35 @@
+{
+  "frozen_manifest_sha256": "656a1c3dc0000fab8b40b36821a93118f9ca6d8073b8e34b920a31a44a299391",
+  "dataset": "CIFAR-10 official test partition",
+  "samples": 10000,
+  "model_roles": [
+    "baseline",
+    "final"
+  ],
+  "batch_size": 128,
+  "device": "cpu",
+  "num_threads": 8,
+  "num_workers": 0,
+  "mode": "eval",
+  "random_augmentation": false,
+  "test_time_augmentation": false,
+  "loss": "ordinary cross entropy",
+  "metrics": [
+    "accuracy",
+    "macro_f1",
+    "per_class_accuracy",
+    "confusion_matrix"
+  ],
+  "confusion_matrix_rows": "true class",
+  "confusion_matrix_columns": "predicted class",
+  "save_predictions": true,
+  "retraining": false,
+  "refit_on_train_plus_validation": false,
+  "test_results_may_change_selection": false,
+  "grad_cam": "Separate gradient-enabled explanation pass; never updates weights or model selection.",
+  "model_selection": "already frozen by E6; no changes after viewing test",
+  "case_selection": "first indices in corrected, both_wrong, regressed, both_correct; up to 2 per group plus first remaining final errors; up to 5 CAM cases",
+  "cam_target": "common true class for both models",
+  "cam_layer": "stages.2 output after final stage pooling",
+  "cam_normalization": "ReLU, bilinear upsample 4x4 to 32x32, independently min-max normalized per map"
+}

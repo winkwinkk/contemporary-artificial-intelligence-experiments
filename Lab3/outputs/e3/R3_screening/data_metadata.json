@@ -1,0 +1,70 @@
+{
+  "seed": 2026,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "train_size": 45000,
+  "val_size": 5000,
+  "test_size": 10000,
+  "train_per_class": [
+    4500,
+    4500,
+    4500,
+    4500,
+    4500,
+    4500,
+    4500,
+    4500,
+    4500,
+    4500
+  ],
+  "val_per_class": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+  ],
+  "test_per_class": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "mean": [
+    0.49149982358047417,
+    0.48209726630582816,
+    0.4462991417313454
+  ],
+  "std": [
+    0.2469549242346906,
+    0.24342679763434122,
+    0.2614775948400135
+  ],
+  "normalization_source": "45000-image training subset only",
+  "source": "https://www.cs.toronto.edu/~kriz/cifar.html",
+  "integrity": "torchvision checked the MD5 hashes of all CIFAR-10 batches",
+  "split_sha256": "33aa6e35894f1979ffa98d60c381e772888511948dbf0e19b10ad072738979fc",
+  "evaluation_split": "validation",
+  "test_evaluated": false
+}

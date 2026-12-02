@@ -1,0 +1,32 @@
+{
+  "model": "S4 Residual+SE",
+  "seed": 2026,
+  "augmentation": "flip",
+  "new_epoch_budget": 80,
+  "cosine_epochs": 50,
+  "cosine_t_max": 50,
+  "cosine_eta_min": 0.001,
+  "cosine_initial_lr": 0.1,
+  "cosine_weight_decay": 0.0005,
+  "lr_step_timing": "after epoch; log actual used LR; checkpoint next-epoch optimizer and scheduler state",
+  "wd_new_candidates": [
+    0,
+    0.0001,
+    0.001
+  ],
+  "wd_epochs": 10,
+  "wd_scheduler": "none",
+  "reference_full": "outputs/e2/S4_full",
+  "reference_screening": "outputs/e2/S4_screening",
+  "initialization": "same random initialization, not pretrained/fine-tuned checkpoints",
+  "replay": {
+    "monitor": "val_loss",
+    "patience": 8,
+    "min_delta": 0,
+    "starts_at_epoch": 1,
+    "classification_selection": "max prefix val accuracy; tie lower val loss",
+    "record_type": "log_replay_simulation"
+  },
+  "conditional_extensions_run": false,
+  "test_evaluated": false
+}

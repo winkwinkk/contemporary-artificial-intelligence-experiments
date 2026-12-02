@@ -1,0 +1,19 @@
+{
+  "screening_epochs": 10,
+  "full_epochs": 50,
+  "seed": 2026,
+  "schemes": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "cutout_length": 16,
+  "cutout_probability": 1.0,
+  "cutout_fill": "zero after normalization (training RGB mean)",
+  "selection": "best validation accuracy among A1-A4; tie: lower loss then scheme ID",
+  "full_baseline_source": "outputs/e0_screening (50 epochs)",
+  "repeated_seeds": false,
+  "test_evaluated": false
+}

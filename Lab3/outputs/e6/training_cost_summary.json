@@ -1,0 +1,6 @@
+{
+  "new_epochs_in_e6": 0,
+  "e0_to_e3_unique_epochs": 350,
+  "e0_to_e3_logged_epoch_seconds": 70088.46307399974,
+  "note": "Continuation prefixes counted once. Includes screens and logged waits; excludes smoke runs, auditing, inference benchmarking, startup and export."
+}

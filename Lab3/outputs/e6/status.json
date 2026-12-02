@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "scope": "E6 audit and model freeze",
+  "selected_candidate": "C4",
+  "new_training_epochs": 0,
+  "test_evaluated": false,
+  "next_stage": "E7"
+}

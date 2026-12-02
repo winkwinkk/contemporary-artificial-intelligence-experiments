@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "selected_scheme": "A2",
+  "rule": "best validation accuracy among A1-A4; tie: lower loss then scheme ID",
+  "screening_epochs": 10,
+  "full_epochs": 50,
+  "test_evaluated": false
+}

@@ -1,0 +1,19 @@
+experiment_id,run_path,stage,run_kind,model,seed,augmentation,optimizer,scheduler,learning_rate,momentum,weight_decay,batch_size,completed_epochs,loss,best_epoch,best_val_acc,val_macro_f1,test_acc,test_macro_f1,parameters,total_epoch_seconds
+e0_screening,C:\当代人工智能\lab3\outputs\e0_screening,E0,full,BaselineCNN,2026,none,SGD,none,0.1,0.9,0.0005,128,50,cross_entropy,27,0.8236,0.8272262755539119,,,1148874,8780.896072199801
+A0_screening,C:\当代人工智能\lab3\outputs\e1\A0_screening,E1,screening,BaselineCNN,2026,none,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.8098,0.8115898274246028,,,1148874,1654.5328813
+A1_screening,C:\当代人工智能\lab3\outputs\e1\A1_screening,E1,screening,BaselineCNN,2026,crop,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.7962,0.7956053057614659,,,1148874,1587.5768225000002
+A2_screening,C:\当代人工智能\lab3\outputs\e1\A2_screening,E1,screening,BaselineCNN,2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,8,0.8008,0.8025341381109765,,,1148874,1600.2642130999993
+A3_screening,C:\当代人工智能\lab3\outputs\e1\A3_screening,E1,screening,BaselineCNN,2026,crop_flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,8,0.7916,0.7949142432621248,,,1148874,1681.0912500999993
+A4_screening,C:\当代人工智能\lab3\outputs\e1\A4_screening,E1,screening,BaselineCNN,2026,crop_flip_cutout,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.7786,0.7816578408800108,,,1148874,1668.9661408999991
+A2_full,C:\当代人工智能\lab3\outputs\e1\A2_full,E1,full,BaselineCNN,2026,flip,SGD,none,0.1,0.9,0.0005,128,50,cross_entropy,27,0.8386,0.8391239210298324,,,1148874,8446.393596400001
+S0_screening,C:\当代人工智能\lab3\outputs\e2\S0_screening,E2,screening,ResidualCNN_SE[],2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,8,0.8054,0.8059424422759204,,,1190922,1859.0986905999998
+S1_screening,C:\当代人工智能\lab3\outputs\e2\S1_screening,E2,screening,ResidualCNN_SE[1],2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.831,0.8313249790022631,,,1191502,1930.5163196999965
+S2_screening,C:\当代人工智能\lab3\outputs\e2\S2_screening,E2,screening,ResidualCNN_SE[2],2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.831,0.8321041799969343,,,1193106,1901.9445649000008
+S3_screening,C:\当代人工智能\lab3\outputs\e2\S3_screening,E2,screening,ResidualCNN_SE[3],2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,7,0.7978,0.797658547252375,,,1199386,1865.0793829000067
+S4_screening,C:\当代人工智能\lab3\outputs\e2\S4_screening,E2,screening,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,none,0.1,0.9,0.0005,128,10,cross_entropy,10,0.8332,0.8343233421129506,,,1202150,1979.849577399993
+S0_full,C:\当代人工智能\lab3\outputs\e2\S0_full,E2,full,ResidualCNN_SE[],2026,flip,SGD,none,0.1,0.9,0.0005,128,50,cross_entropy,33,0.8538,0.8535592922505227,,,1190922,9257.85509619999
+S4_full,C:\当代人工智能\lab3\outputs\e2\S4_full,E2,full,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,none,0.1,0.9,0.0005,128,50,cross_entropy,34,0.861,0.8595844794626327,,,1202150,11789.750801700011
+T1_cosine,C:\当代人工智能\lab3\outputs\e3\T1_cosine,E3,full,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,cosine,0.1,0.9,0.0005,128,50,cross_entropy,44,0.919,0.9187668765324158,,,1202150,13566.39598939997
+R0_screening,C:\当代人工智能\lab3\outputs\e3\R0_screening,E3,screening,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,none,0.1,0.9,0.0,128,10,cross_entropy,10,0.8586,0.8590880986564894,,,1202150,1944.1079910999833
+R1_screening,C:\当代人工智能\lab3\outputs\e3\R1_screening,E3,screening,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,none,0.1,0.9,0.0001,128,10,cross_entropy,10,0.8456,0.8487324136590919,,,1202150,1991.426819300017
+R3_screening,C:\当代人工智能\lab3\outputs\e3\R3_screening,E3,screening,"ResidualCNN_SE[1, 2, 3]",2026,flip,SGD,none,0.1,0.9,0.001,128,10,cross_entropy,10,0.799,0.7993431448328815,,,1202150,2021.9293453999562

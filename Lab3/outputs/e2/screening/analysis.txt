@@ -1,0 +1,40 @@
+E2 screening: 10 epochs, seed 2026, horizontal flip.
+Configuration, split and validation prediction audits passed. No test evaluation.
+
+M0 CNN: val=80.08%, Macro-F1=0.802534, best epoch=8, parameters=1148874, delta vs S0=-0.46pp, time=1600.3s
+S0 Residual: val=80.54%, Macro-F1=0.805942, best epoch=8, parameters=1190922, delta vs S0=+0.00pp, time=1859.1s
+S1 SE-stage1: val=83.10%, Macro-F1=0.831325, best epoch=10, parameters=1191502, delta vs S0=+2.56pp, time=1930.5s
+S2 SE-stage2: val=83.10%, Macro-F1=0.832104, best epoch=10, parameters=1193106, delta vs S0=+2.56pp, time=1901.9s
+S3 SE-stage3: val=79.78%, Macro-F1=0.797659, best epoch=7, parameters=1199386, delta vs S0=-0.76pp, time=1865.1s
+S4 SE-all: val=83.32%, Macro-F1=0.834323, best epoch=10, parameters=1202150, delta vs S0=+2.78pp, time=1979.8s
+
+Residual vs ordinary CNN: +0.46 percentage points.
+Residual model adds projected shortcuts and changes the second activation to after addition; parameter counts differ.
+SE variants share main/shortcut initial weights, data split and budgets; only SE placement differs.
+Short-budget position rankings may change with more training. Only S0 and the selected SE candidate receive full training.
+Single seed: no across-seed standard deviation or significance claim.
+Inference timings use fixed validation inputs, 8 CPU threads, batch 128, 5 warmups and 25 measured batches.
+Times exclude preprocessing; amortized per-image cost is not batch-size-1 latency. Host load may vary.
+Best checkpoints are selected on validation; final independent testing remains for E6/E7.
+
+SE class-level effects relative to S0 (percentage points):
+S1 SE-stage1: largest increase bird +13.8; largest decrease dog -14.6
+Extra parameters vs S0: 580 (0.05%).
+Measured model-forward batch latency change vs S0: +2.60%.
+S2 SE-stage2: largest increase bird +14.6; largest decrease dog -9.8
+Extra parameters vs S0: 2184 (0.18%).
+Measured model-forward batch latency change vs S0: +0.79%.
+S3 SE-stage3: largest increase airplane +11.6; largest decrease horse -20.2
+Extra parameters vs S0: 8464 (0.71%).
+Measured model-forward batch latency change vs S0: +0.69%.
+S4 SE-all: largest increase cat +13.0; largest decrease truck -10.4
+Extra parameters vs S0: 11228 (0.94%).
+Measured model-forward batch latency change vs S0: +4.29%.
+
+Elapsed training-time diagnostics:
+M0 CNN: median epoch 162.8s, max epoch 163.6s at epoch 7.
+S0 Residual: median epoch 185.5s, max epoch 188.4s at epoch 2.
+S1 SE-stage1: median epoch 193.1s, max epoch 193.7s at epoch 4.
+S2 SE-stage2: median epoch 189.4s, max epoch 193.8s at epoch 4.
+S3 SE-stage3: median epoch 186.6s, max epoch 187.9s at epoch 10.
+S4 SE-all: median epoch 197.9s, max epoch 199.8s at epoch 10.

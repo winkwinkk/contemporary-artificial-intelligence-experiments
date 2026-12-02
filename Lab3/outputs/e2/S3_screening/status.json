@@ -1,0 +1,9 @@
+{
+  "run_kind": "screening",
+  "completed_epochs": 10,
+  "target_epochs": 10,
+  "best_epoch": 7,
+  "best_val_accuracy": 0.7978,
+  "test_evaluated": false,
+  "state": "completed"
+}

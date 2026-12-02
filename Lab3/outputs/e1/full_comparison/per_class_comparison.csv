@@ -1,0 +1,21 @@
+scheme,category,accuracy,delta_vs_A0_pp
+A0 Baseline,airplane,0.808,0.0
+A0 Baseline,automobile,0.9,0.0
+A0 Baseline,bird,0.878,0.0
+A0 Baseline,cat,0.734,0.0
+A0 Baseline,deer,0.852,0.0
+A0 Baseline,dog,0.77,0.0
+A0 Baseline,frog,0.838,0.0
+A0 Baseline,horse,0.758,0.0
+A0 Baseline,ship,0.896,0.0
+A0 Baseline,truck,0.802,0.0
+A2 Flip,airplane,0.89,8.199999999999996
+A2 Flip,automobile,0.88,-2.0000000000000018
+A2 Flip,bird,0.868,-1.0000000000000009
+A2 Flip,cat,0.642,-9.199999999999998
+A2 Flip,deer,0.828,-2.400000000000002
+A2 Flip,dog,0.784,1.4000000000000012
+A2 Flip,frog,0.9,6.2000000000000055
+A2 Flip,horse,0.896,13.8
+A2 Flip,ship,0.878,-1.8000000000000016
+A2 Flip,truck,0.82,1.7999999999999905

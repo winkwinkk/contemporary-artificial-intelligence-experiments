@@ -1,0 +1,63 @@
+{
+  "device": "cpu",
+  "threads": 8,
+  "torch": "2.6.0+cpu",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "input_source": "first 128 fixed validation indices",
+  "input_sha256": "24660ad174aebef09f415ec86bd414f087f37b52726fcdbc2804962e41b79560",
+  "timing_scope": "forward only; excludes preprocessing and loading; channels_last; eval; inference_mode",
+  "note": "Same-session sequential measurements. Host variation remains; amortized image time is not batch-1 latency.",
+  "test_evaluated": false,
+  "records": [
+    {
+      "candidate": "C0",
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 133.6522000055993,
+      "p95_batch_ms": 138.81510000210255,
+      "median_amortized_ms_per_image": 1.0441578125437445,
+      "images_per_second": 957.70963736203
+    },
+    {
+      "candidate": "C1",
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 131.45130001066718,
+      "p95_batch_ms": 138.8786999945296,
+      "median_amortized_ms_per_image": 1.0269632813333374,
+      "images_per_second": 973.7446490800235
+    },
+    {
+      "candidate": "C2",
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 152.13910001330078,
+      "p95_batch_ms": 155.8527599903755,
+      "median_amortized_ms_per_image": 1.1885867188539123,
+      "images_per_second": 841.3353305547988
+    },
+    {
+      "candidate": "C3",
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 157.25299999758136,
+      "p95_batch_ms": 165.75790000206325,
+      "median_amortized_ms_per_image": 1.2285390624811043,
+      "images_per_second": 813.9749321282819
+    },
+    {
+      "candidate": "C4",
+      "batch_size": 128,
+      "warmup_batches": 5,
+      "measured_batches": 25,
+      "median_batch_ms": 157.22709998954087,
+      "p95_batch_ms": 163.47065999580082,
+      "median_amortized_ms_per_image": 1.228336718668288,
+      "images_per_second": 814.1090181559977
+    }
+  ]
+}

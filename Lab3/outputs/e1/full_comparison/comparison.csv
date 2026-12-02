@@ -1,0 +1,3 @@
+scheme,path,epochs,seed,augmentation,best_epoch,val_accuracy,val_macro_f1,val_loss,last_train_accuracy,last_val_accuracy,delta_vs_A0_pp,total_epoch_seconds
+A0 Baseline,C:\当代人工智能\lab3\outputs\e0_screening,50,2026,none,27,0.8236,0.8272262755539119,0.5466196799039841,0.9364222222222223,0.6678,0.0,8780.896072199801
+A2 Flip,C:\当代人工智能\lab3\outputs\e1\A2_full,50,2026,flip,27,0.8386,0.8391239210298324,0.4756839904308319,0.9045333333333333,0.6538,1.5000000000000013,8446.393596400001

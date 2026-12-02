@@ -1,0 +1,137 @@
+{
+  "state": "passed",
+  "frozen_manifest_sha256": "656a1c3dc0000fab8b40b36821a93118f9ca6d8073b8e34b920a31a44a299391",
+  "evaluation_split": "test",
+  "samples_per_model": 10000,
+  "identical_target_order": true,
+  "metrics_rebuilt_from_predictions": true,
+  "class_totals_verified": true,
+  "paired_outcomes_verified": true,
+  "gradcam_examples": 5,
+  "model_state_unchanged": true,
+  "no_parameter_gradients": true,
+  "frozen_weights_unchanged": true,
+  "new_training_epochs": 0,
+  "output_files": [
+    {
+      "path": "outputs/e7/analysis.md",
+      "sha256": "da7e5fdf9422cc459321aac00438f51c0e68e5a0bc9e950b6640e8da68768f3d"
+    },
+    {
+      "path": "outputs/e7/baseline/confusion_matrix.csv",
+      "sha256": "17a757a5eb5523e8d984eb3d11c0faf2ce4ddad68170257826dd36b384e644e4"
+    },
+    {
+      "path": "outputs/e7/baseline/confusion_matrix.png",
+      "sha256": "1667ce76d1de055330817f1f412781b6d6d4a80f5670530a02ab7d7b2a8dd52b"
+    },
+    {
+      "path": "outputs/e7/baseline/confusion_matrix_normalized.csv",
+      "sha256": "2f24fb2682a842e5c7254c2a47fffd34e1dd3c9ea19ca4c320b890fee60537bf"
+    },
+    {
+      "path": "outputs/e7/baseline/metrics.json",
+      "sha256": "4a9004c0caaf7c9d653409ea440968bfd6576e3717275c609593cb3a6bf2587a"
+    },
+    {
+      "path": "outputs/e7/baseline/per_class_accuracy.csv",
+      "sha256": "42b485e2838f1853b029cdd922efbe9aed283c7f1bac0c6ee4e56c964428b475"
+    },
+    {
+      "path": "outputs/e7/baseline/predictions.csv",
+      "sha256": "b069fb441546e957eda6275c886a235d6de2ad46b4a12df3db2cc54896819e9b"
+    },
+    {
+      "path": "outputs/e7/case_notes.md",
+      "sha256": "5c861a63d3039befeb5066633d205e50da1b0202ab9142f38314223876cb20b5"
+    },
+    {
+      "path": "outputs/e7/final/confusion_matrix.csv",
+      "sha256": "3c962be48905763bbf31fa22ae1d4c4e0e9b8e37b7870bfcf353f42bd3362489"
+    },
+    {
+      "path": "outputs/e7/final/confusion_matrix.png",
+      "sha256": "2bb90b24125f40e8fe5ca7f417377446f538da1cecf3fc8131c471681c5c47a2"
+    },
+    {
+      "path": "outputs/e7/final/confusion_matrix_normalized.csv",
+      "sha256": "bd5674ec0018f2d948f29b6180182e0f9073064f22efca4cea555ddb0360d21d"
+    },
+    {
+      "path": "outputs/e7/final/metrics.json",
+      "sha256": "101f532844c4b9c1224960e96a46607f41128ca096ba51daa40da122633d5ba4"
+    },
+    {
+      "path": "outputs/e7/final/per_class_accuracy.csv",
+      "sha256": "1a919530b523dfb0bf7cb98a4bcf193a54db65da6faec2a00485265170f3ed00"
+    },
+    {
+      "path": "outputs/e7/final/predictions.csv",
+      "sha256": "85eda6a5a577fa683bcbf9035f78b7a6f76d5798ed24dea65c753818c659ae95"
+    },
+    {
+      "path": "outputs/e7/gradcam/comparison.png",
+      "sha256": "9d44f37488d1e8ddc4ec7e54c55dcee3d2cfb63eae42396e073bbd106b1a2b2a"
+    },
+    {
+      "path": "outputs/e7/gradcam/heatmaps.npz",
+      "sha256": "61df1bc77bdb4c19f9a02a1ec9a32f72659c0bfc4acf3d19b36dd5598689405e"
+    },
+    {
+      "path": "outputs/e7/gradcam/metadata.json",
+      "sha256": "5d2c70b12b073b0a14022bed02c94ecf3c260f509c2cc02b4134678dd8da46fd"
+    },
+    {
+      "path": "outputs/e7/paired_error_cases.png",
+      "sha256": "94f06b1c80c293f0d9db71949eb85ec5603746c16041e0661d2ca7c1ea03ad57"
+    },
+    {
+      "path": "outputs/e7/paired_outcomes.json",
+      "sha256": "bce6eaee636baf11b291913701e1741bdb2fa5933b3eb00ac3bc4b516147a312"
+    },
+    {
+      "path": "outputs/e7/paired_predictions.csv",
+      "sha256": "04e6a41bab3d92f25de4a17b6578ded0c58fb5156ac8b3f26fb497edfc275130"
+    },
+    {
+      "path": "outputs/e7/per_class_comparison.csv",
+      "sha256": "44a14d23b902452a7fd964f08ac994c8803a1620691fc225595f29bfdd6edc8d"
+    },
+    {
+      "path": "outputs/e7/per_class_comparison.png",
+      "sha256": "2ef44257c30a6682115a379c084515547a5b365bbeeeb077d5d25393129f5fc9"
+    },
+    {
+      "path": "outputs/e7/protocol.json",
+      "sha256": "d697a956f3364d4e858b89b668905d14e3762d7b9f8ba228cd7789007f665472"
+    },
+    {
+      "path": "outputs/e7/test_comparison.csv",
+      "sha256": "71b9bd56f598fa0bbe99d289563bc3117e492b9edc4190ddaaffd40ee18f14fb"
+    },
+    {
+      "path": "outputs/e7/top_confusions.csv",
+      "sha256": "c038939f0bcaef59e86e54a27b22d7a1ae56ee7a0d37aa0336e18cb2ec420d6c"
+    }
+  ],
+  "postprocessing_note": "Paired figure layout re-rendered from cached predictions, and manually reviewed case_notes.md added. No additional model evaluation, retraining or selection.",
+  "figures_visually_reviewed": [
+    "paired_error_cases.png",
+    "gradcam/comparison.png"
+  ],
+  "test_batch_sha256": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+  "implementation_files": [
+    {
+      "path": "scripts/run_e7.py",
+      "sha256": "90ced73969a5e833bd106aa760451e4b30a1e749d1614b08f60f4cdff0606bde"
+    },
+    {
+      "path": "utils/gradcam.py",
+      "sha256": "1bdd66a1e6760f15c634e90a6698a011b365baf9bbb5acd50c039fc4a3cf867c"
+    },
+    {
+      "path": "utils/test_evaluation.py",
+      "sha256": "e91c19399e53da25ed29d3f34810102ac45b0339e7fcdaeeffc2528177f1c55e"
+    }
+  ]
+}

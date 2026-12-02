@@ -1,0 +1,202 @@
+[
+  {
+    "test_index": 6,
+    "group": "corrected",
+    "role": "baseline",
+    "target_class": 1,
+    "target_class_name": "automobile",
+    "predicted_class": 9,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 6,
+    "group": "corrected",
+    "role": "final",
+    "target_class": 1,
+    "target_class_name": "automobile",
+    "predicted_class": 1,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 35,
+    "group": "both_wrong",
+    "role": "baseline",
+    "target_class": 2,
+    "target_class_name": "bird",
+    "predicted_class": 6,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 35,
+    "group": "both_wrong",
+    "role": "final",
+    "target_class": 2,
+    "target_class_name": "bird",
+    "predicted_class": 3,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 53,
+    "group": "regressed",
+    "role": "baseline",
+    "target_class": 3,
+    "target_class_name": "cat",
+    "predicted_class": 3,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 53,
+    "group": "regressed",
+    "role": "final",
+    "target_class": 3,
+    "target_class_name": "cat",
+    "predicted_class": 5,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 0,
+    "group": "both_correct",
+    "role": "baseline",
+    "target_class": 3,
+    "target_class_name": "cat",
+    "predicted_class": 3,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 0,
+    "group": "both_correct",
+    "role": "final",
+    "target_class": 3,
+    "target_class_name": "cat",
+    "predicted_class": 3,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 15,
+    "group": "corrected",
+    "role": "baseline",
+    "target_class": 8,
+    "target_class_name": "ship",
+    "predicted_class": 6,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  },
+  {
+    "test_index": 15,
+    "group": "corrected",
+    "role": "final",
+    "target_class": 8,
+    "target_class_name": "ship",
+    "predicted_class": 8,
+    "layer": "stages.2 output after pooling",
+    "native_size": [
+      4,
+      4
+    ],
+    "output_size": [
+      32,
+      32
+    ],
+    "normalization": "independent min-max per map after ReLU and bilinear upsampling",
+    "cam_has_positive_response": true,
+    "weights_updated": false
+  }
+]

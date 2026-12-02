@@ -1,0 +1,6 @@
+{
+  "state": "completed",
+  "selected_scheme": "S4",
+  "rule": "best validation accuracy among S1-S4; tie: lower validation loss then ID",
+  "test_evaluated": false
+}

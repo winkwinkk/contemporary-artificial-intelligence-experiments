@@ -1,0 +1,8 @@
+{
+  "recommended_scheme": "A2",
+  "validated_candidate": "A2",
+  "reason": "higher best validation accuracy at matched 50-epoch budget; tie favors no augmentation",
+  "delta_vs_A0_pp": 1.5000000000000013,
+  "single_seed_only": true,
+  "test_evaluated": false
+}

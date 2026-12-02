@@ -1,0 +1,15 @@
+E1 full_comparison: equal 50-epoch budgets, one fixed seed 2026.
+All metrics are validation metrics. Test set not evaluated.
+All controlled configuration fields and split metadata match. Artifact audit passed.
+
+A0 Baseline: best val=82.36%, delta=+0.00 percentage points, best epoch=27, time=8780.9s
+A2 Flip: best val=83.86%, delta=+1.50 percentage points, best epoch=27, time=8446.4s
+
+Largest class-level increases/decreases vs A0 (percentage points):
+A2 Flip: largest increase horse +13.8; largest decrease cat -9.2
+
+Training metrics for augmented runs are measured on randomly transformed images.
+Lower online training accuracy can reflect a harder task and is not directly comparable to clean validation accuracy.
+No repeated seeds: no standard deviation or statistical significance is claimed.
+Elapsed times are measured sequentially on the same host but host load and clock speed can vary.
+The fully trained candidate was selected using validation; an independent test comparison remains for E6/E7.

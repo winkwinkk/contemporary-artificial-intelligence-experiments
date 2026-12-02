@@ -1,0 +1,9 @@
+{
+  "run_kind": "full",
+  "completed_epochs": 50,
+  "target_epochs": 50,
+  "best_epoch": 27,
+  "best_val_accuracy": 0.8236,
+  "test_evaluated": false,
+  "state": "completed"
+}

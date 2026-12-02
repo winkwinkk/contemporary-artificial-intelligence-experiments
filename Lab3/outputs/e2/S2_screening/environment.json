@@ -1,0 +1,10 @@
+{
+  "python": "3.10.21",
+  "torch": "2.6.0+cpu",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "device": "cpu",
+  "threads": 8,
+  "deterministic_algorithms": true,
+  "memory_format": "channels_last"
+}

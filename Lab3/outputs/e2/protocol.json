@@ -1,0 +1,37 @@
+{
+  "screening_epochs": 10,
+  "full_epochs": 50,
+  "seed": 2026,
+  "augmentation": "flip",
+  "se_reduction": 16,
+  "se_stages": [
+    [],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "blocks_per_stage": 1,
+  "channels": [
+    64,
+    128,
+    256
+  ],
+  "placement": "after main branch BN2, before addition; ReLU and pool after addition",
+  "initialization": "main convolution and classifier initialization matched; isolated shortcut/SE seeds",
+  "selection": "best validation accuracy among S1-S4; tie: lower validation loss then ID",
+  "baseline_screening": "outputs/e1/A2_screening",
+  "baseline_full": "outputs/e1/A2_full",
+  "repeated_seeds": false,
+  "test_evaluated": false
+}

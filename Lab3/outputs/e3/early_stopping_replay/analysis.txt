@@ -1,0 +1,10 @@
+RETROSPECTIVE LOG REPLAY ONLY. No training was stopped and no model checkpoint was reconstructed.
+Monitor val_loss, strict improvement, patience=8, min_delta=0.
+Select max validation accuracy (tie: lower loss) within the observed prefix, never from future epochs.
+
+T0 Fixed: simulated stop=26, triggered=True, prefix best=84.42% at epoch 18, loss vs full=1.68pp, hypothetical saved epochs=24, estimated avoided logged time=6613.8s, elapsed outliers=[49]
+T1 Cosine: simulated stop=50, triggered=False, prefix best=91.90% at epoch 44, loss vs full=0.00pp, hypothetical saved epochs=0, estimated avoided logged time=0.0s, elapsed outliers=[32]
+
+Avoided time is an estimate from recorded elapsed epochs, not actual savings; outliers can inflate it.
+No prefix Macro-F1/confusion matrix or model weights are inferred from the logs.
+A real early-stop model requires its corresponding saved checkpoint or an independent training run.

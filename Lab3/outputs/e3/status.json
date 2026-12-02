@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "scope": "E3 core",
+  "new_epochs": 80,
+  "early_stopping": "log_replay_simulation",
+  "conditional_extensions_run": false,
+  "test_evaluated": false
+}

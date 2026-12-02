@@ -1,0 +1,21 @@
+scheme,category,accuracy,delta_vs_reference_pp
+T0 Fixed (reused),airplane,0.93,0.0
+T0 Fixed (reused),automobile,0.896,0.0
+T0 Fixed (reused),bird,0.776,0.0
+T0 Fixed (reused),cat,0.666,0.0
+T0 Fixed (reused),deer,0.896,0.0
+T0 Fixed (reused),dog,0.8,0.0
+T0 Fixed (reused),frog,0.91,0.0
+T0 Fixed (reused),horse,0.89,0.0
+T0 Fixed (reused),ship,0.926,0.0
+T0 Fixed (reused),truck,0.92,0.0
+T1 Cosine,airplane,0.95,1.9999999999999907
+T1 Cosine,automobile,0.958,6.199999999999994
+T1 Cosine,bird,0.892,11.6
+T1 Cosine,cat,0.812,14.600000000000001
+T1 Cosine,deer,0.914,1.8000000000000016
+T1 Cosine,dog,0.868,6.799999999999995
+T1 Cosine,frog,0.932,2.200000000000002
+T1 Cosine,horse,0.928,3.8000000000000034
+T1 Cosine,ship,0.966,3.9999999999999925
+T1 Cosine,truck,0.97,4.999999999999993

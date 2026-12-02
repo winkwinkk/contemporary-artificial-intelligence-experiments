@@ -1,0 +1,12 @@
+{
+  "state": "passed",
+  "candidates": 5,
+  "validation_samples_per_candidate": 5000,
+  "checkpoint_predictions_reproduced": true,
+  "source_configs_metadata_history_verified": true,
+  "selected_candidate": "C4",
+  "snapshots_verified": true,
+  "new_training_epochs": 0,
+  "test_evaluated": false,
+  "frozen_manifest_sha256": "656a1c3dc0000fab8b40b36821a93118f9ca6d8073b8e34b920a31a44a299391"
+}
